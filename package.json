@@ -14,22 +14,22 @@
     "lint:unsafe-fix": "biome lint --write --unsafe .",
     "type-check": "tsc --noEmit",
     "type-check:ai": "tsc --noEmit 2>&1",
-    "ai-check": "bun run format && bun run lint:ai && bun run type-check:ai",
+    "ai-check": "pnpm run format && pnpm run lint:ai && pnpm run type-check:ai",
     "db:generate": "drizzle-kit generate",
-    "db:migrate:local": "bunx wrangler d1 migrations apply cloudflare-workers-template --local",
-    "db:migrate:remote": "bunx wrangler d1 migrations apply cloudflare-workers-template --remote"
+    "db:migrate:local": "wrangler d1 migrations apply cloudflare-workers-template --local",
+    "db:migrate:remote": "wrangler d1 migrations apply cloudflare-workers-template --remote"
   },
+  "packageManager": "pnpm@12.29.0",
   "dependencies": {
     "@hono/standard-validator": "^0.4.1",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.23",
+    "hono": "^5.0.2",
     "valibot": "^1.5.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.15",
+    "@biomejs/biome": "2.6.10",
     "@tsconfig/strictest": "^2.0.9",
-    "@types/bun": "^1.4.5",
-    "@types/node": "^25.9.12",
+    "@types/node": "^26.6.12",
     "drizzle-kit": "^0.31.11",
     "typescript": "^7.0.2",
     "wrangler": "^4.171.0"

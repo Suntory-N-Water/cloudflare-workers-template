@@ -27,7 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/setup
-      - run: bun run lint
+      - run: pnpm run lint
 
   type-check:
     name: type-check
@@ -40,4 +40,4 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/setup
-      - run: bun run type-check
+      - run: pnpm run type-check

@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+# リリースから1日未満のバージョンをインストールしない(分単位)
+minimumReleaseAge: 1440
